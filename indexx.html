@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatheryy</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Weather App</h2>
+
+        <input id="city" type="text" placeholder="Enter city name">
+
+        <div class="button-row">
+            <button onclick="getWeather()">Get Weather</button>
+            <button class="mic-btn" onclick="startVoice()">🎤</button>
+        </div>
+
+        <div id="loading" class="loading">Loading...</div>
+
+        <!-- EMOJI ANIMATION BOX -->
+        <div id="animation"></div>
+
+        <div id="result"></div>
+
+        <h3>7-Day Forecast</h3>
+        <div id="forecast" class="forecast-container"></div>
+
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
